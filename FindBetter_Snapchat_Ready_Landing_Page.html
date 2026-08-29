@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="FindBetter — 18+ connection and dating service. Connect with people for friendship and dating.">
+<title>FindBetter — 18+ Connections</title>
+<style>
+:root{--bg:#080a12;--panel:#111522;--panel2:#171b2b;--text:#f8f9ff;--muted:#a9afc1;--line:#2a3043;--accent:#ff3d76;--accent2:#7c5cff;--tg:#229ed9}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,Arial,"Noto Sans Devanagari",sans-serif;background:linear-gradient(180deg,#070912,#0c0f19);color:var(--text);line-height:1.55}
+a{color:inherit;text-decoration:none}
+.container{width:min(1080px,calc(100% - 32px));margin:auto}
+.nav{padding:20px 0;border-bottom:1px solid rgba(255,255,255,.06)}
+.navin{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:900;font-size:20px}.brandmark{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,var(--accent),var(--accent2));box-shadow:0 8px 25px #ff3d7630}
+.navlinks{display:flex;gap:18px;color:var(--muted);font-size:13px}
+.hero{padding:70px 0 45px;text-align:center}
+.eyebrow{display:inline-flex;gap:8px;align-items:center;padding:8px 13px;border:1px solid #343b52;border-radius:999px;background:#111523;color:#cbd1e2;font-size:12px;font-weight:800;letter-spacing:.5px}
+h1{font-size:clamp(40px,7vw,72px);line-height:1.04;margin:20px auto 15px;max-width:850px;letter-spacing:-2px}
+h1 span{background:linear-gradient(90deg,#ff5c8c,#9a83ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{max-width:690px;margin:auto;color:var(--muted);font-size:18px}
+.trust{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin:25px 0}.trust span{padding:8px 12px;border:1px solid var(--line);border-radius:999px;background:#101421;color:#cbd1df;font-size:12px}
+.card{background:linear-gradient(180deg,#121624,#0f1320);border:1px solid var(--line);border-radius:24px;box-shadow:0 25px 70px #0007;padding:26px;max-width:780px;margin:0 auto}
+.card h2{text-align:center;font-size:25px}.sub{text-align:center;color:var(--muted);font-size:14px;margin:6px 0 22px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field{display:flex;flex-direction:column;gap:7px}.full{grid-column:1/-1}
+label{font-size:13px;color:#d9ddec;font-weight:700}
+input,select,textarea{width:100%;border:1px solid #343b50;background:#090c15;color:#fff;border-radius:12px;padding:13px 14px;font-size:15px;outline:0}
+input:focus,select:focus,textarea:focus{border-color:#7966ff;box-shadow:0 0 0 3px #7966ff22}textarea{min-height:90px;resize:vertical}
+.choices{display:flex;gap:9px;flex-wrap:wrap}.choices input{display:none}.choices label{border:1px solid #343b50;border-radius:999px;padding:10px 14px;cursor:pointer;background:#0b0f19}.choices input:checked+label{border-color:var(--accent);background:#ff3d7618}
+.notice{font-size:12px;color:#9fa6ba;background:#0b0f19;border:1px solid #262d40;border-radius:12px;padding:12px;margin:18px 0}
+.consent{display:flex;gap:10px;align-items:flex-start;font-size:12px;color:#aeb4c5;margin-top:16px}.consent input{width:auto;margin-top:3px}
+.actions{display:flex;gap:10px;margin-top:20px}.btn{border:0;border-radius:12px;padding:14px 18px;font-weight:900;cursor:pointer;font-size:15px}.primary{flex:1;background:linear-gradient(135deg,var(--accent),#e92861);color:#fff}.secondary{background:#171c2b;border:1px solid #343b50;color:#fff}
+.telegram{margin-top:18px;padding:20px;border:1px solid #2f9fd4;background:#0b1720;border-radius:18px;text-align:center}.telegram h3{font-size:18px}.telegram p{color:#aeb8c8;font-size:13px;margin:4px 0 13px}.tgbtn{display:inline-block;background:var(--tg);padding:12px 18px;border-radius:11px;font-weight:900}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:28px auto;max-width:780px}.feature{background:#0f1320;border:1px solid var(--line);border-radius:18px;padding:20px}.feature b{display:block;margin-bottom:5px}.feature span{color:var(--muted);font-size:13px}
+footer{border-top:1px solid rgba(255,255,255,.06);margin-top:45px;padding:28px 0;color:#8e95a9;font-size:12px}.footin{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.footlinks{display:flex;gap:15px;color:#b7bdd0}
+.modal{display:none;position:fixed;inset:0;background:#000b;z-index:10;padding:20px;overflow:auto}.modal.show{display:block}.modalbox{max-width:760px;margin:40px auto;background:#101421;border:1px solid #30384e;border-radius:20px;padding:25px}.modalbox h2{margin-bottom:12px}.modalbox h3{margin:18px 0 6px}.modalbox p,.modalbox li{color:#b8bfd0;font-size:14px}.modalbox ul{padding-left:20px}.close{float:right;background:#1a2030;border:1px solid #374056;color:#fff;border-radius:9px;padding:7px 11px;cursor:pointer}
+@media(max-width:680px){.grid,.features{grid-template-columns:1fr}.full{grid-column:auto}.navlinks{display:none}.hero{padding-top:45px}.card{padding:18px}.actions{flex-direction:column}.btn{width:100%}}
+</style>
+</head>
+<body>
+<header class="nav"><div class="container navin">
+<a class="brand" href="#"><span class="brandmark">F</span>FindBetter</a>
+<nav class="navlinks"><a href="#how">How it works</a><a href="#" onclick="openModal('privacy');return false">Privacy</a><a href="#" onclick="openModal('terms');return false">Terms</a></nav>
+</div></header>
+
+<main>
+<section class="hero"><div class="container">
+<div class="eyebrow">🔞 18+ ONLY &nbsp;•&nbsp; PRIVACY FIRST</div>
+<h1>Meet people. Build <span>real connections.</span></h1>
+<p>FindBetter helps adults discover compatible connections for friendship and dating. You choose what information you share.</p>
+<div class="trust"><span>✓ 18+ community</span><span>✓ Consent-based sharing</span><span>✓ No automatic Telegram message</span></div>
+</div></section>
+
+<section class="container">
+<div class="card">
+<h2>Tell us what you're looking for</h2>
+<div class="sub">Only provide information you are comfortable sharing.</div>
+<form id="leadForm">
+<div class="grid">
+<div class="field"><label for="name">Name *</label><input id="name" name="name" required maxlength="80" autocomplete="name"></div>
+<div class="field"><label for="age">Age (18+) *</label><input id="age" name="age" type="number" min="18" max="100" required></div>
+<div class="field"><label for="city">City *</label><input id="city" name="city" required maxlength="80" autocomplete="address-level2"></div>
+<div class="field"><label for="looking">Connection type *</label><select id="looking" name="looking" required><option value="">Select</option><option>Friendship</option><option>Dating</option></select></div>
+<div class="field full"><label>Preferred age range</label><select name="preferred_age"><option>18–24</option><option>25–34</option><option>35–44</option><option>45+</option></select></div>
+<div class="field full"><label for="about">About you (optional)</label><textarea id="about" name="about" maxlength="500" placeholder="Interests, hobbies or what you'd like in a connection"></textarea></div>
+</div>
+
+<div class="notice">🔒 <b>Privacy notice:</b> We ask only for the information needed to understand your request. We do not ask for passwords, financial information, sexual information, or other sensitive personal information through this form. Read our <a href="#" onclick="openModal('privacy');return false" style="color:#7ea2ff">Privacy Policy</a> before submitting.</div>
+
+<label class="consent"><input id="consent" type="checkbox" required><span>I confirm that I am 18 or older, the information I provide is mine, and I agree that FindBetter may use these details to respond to my request as described in the Privacy Policy. I understand that I can contact FindBetter to request access or deletion of my information.</span></label>
+
+<div class="actions"><button class="btn secondary" type="reset">Clear</button><button class="btn primary" type="submit">Continue to Telegram →</button></div>
+</form>
+
+<div class="telegram"><h3>Prefer to talk directly?</h3><p>Contact FindBetter on Telegram. Your Telegram app will open; no message is sent automatically.</p><a class="tgbtn" href="https://t.me/FINDBETer" target="_blank" rel="noopener noreferrer">💬 @FINDBETer</a></div>
+</div>
+
+<div class="features" id="how">
+<div class="feature"><b>01 · Choose</b><span>Tell us whether you're looking for friendship or dating.</span></div>
+<div class="feature"><b>02 · Connect</b><span>Use Telegram to contact our team when you're ready.</span></div>
+<div class="feature"><b>03 · Stay in control</b><span>Share only information you're comfortable providing.</span></div>
+</div>
+</section>
+</main>
+
+<footer><div class="container footin"><div>© 2026 FindBetter · 18+ only</div><div class="footlinks"><a href="#" onclick="openModal('privacy');return false">Privacy Policy</a><a href="#" onclick="openModal('terms');return false">Terms</a><a href="#" onclick="openModal('contact');return false">Contact</a></div></div></footer>
+
+<div class="modal" id="privacy"><div class="modalbox"><button class="close" onclick="closeModal('privacy')">Close</button><h2>Privacy Policy</h2><p><b>Last updated: 29 August 2026</b></p>
+<h3>1. Who we are</h3><p>FindBetter is an 18+ connection service. This Privacy Policy explains how we collect, use, store and protect information submitted through this website.</p>
+<h3>2. Information we collect</h3><p>When you voluntarily use our form, we may collect your name, age, city, connection preference, preferred age range and optional information you choose to provide about yourself. We do not request passwords, payment-card details, sexual information, or other sensitive personal information through this form.</p>
+<h3>3. How we use information</h3><p>We use submitted information to understand your request, respond to you, provide the requested connection service, maintain safety, and improve the website. We do not sell your personal information.</p>
+<h3>4. Telegram</h3><p>If you choose to contact us through Telegram, Telegram processes information under its own terms and privacy policy. This website does not automatically send a Telegram message without your action.</p>
+<h3>5. Sharing</h3><p>We do not publicly display your submitted details. We may share information only when necessary to provide the service, comply with law, protect users, or operate essential technical services. We do not sell personal information.</p>
+<h3>6. Security and retention</h3><p>We take reasonable technical and organizational measures to protect information. We retain information only for as long as reasonably necessary for the purpose for which it was collected, unless a longer period is required by law.</p>
+<h3>7. Your choices</h3><p>You may ask us to access, correct or delete information you previously submitted, subject to applicable law. Use the Telegram contact below to make a request.</p>
+<h3>8. Children</h3><p>FindBetter is intended only for people aged 18 or older. We do not knowingly collect information from anyone under 18.</p>
+<h3>9. Contact</h3><p>Privacy requests can be made through Telegram: <a href="https://t.me/FINDBETer" target="_blank" style="color:#7ea2ff">@FINDBETer</a>.</p>
+</div></div>
+
+<div class="modal" id="terms"><div class="modalbox"><button class="close" onclick="closeModal('terms')">Close</button><h2>Terms of Use</h2><p><b>Last updated: 29 August 2026</b></p><h3>18+ requirement</h3><p>You must be at least 18 years old to use FindBetter.</p><h3>Honest information</h3><p>Provide information that is truthful and belongs to you. Do not impersonate another person or submit someone else's private information.</p><h3>Respect and safety</h3><p>Do not use the service to harass, threaten, scam, exploit or deceive another person. Never share passwords, financial credentials or other highly sensitive information.</p><h3>Service limitations</h3><p>FindBetter facilitates introductions and communication. We do not guarantee a match, relationship, response, or outcome.</p><h3>Changes</h3><p>We may update these terms when the service changes. The latest version will be published on this page.</p></div></div>
+
+<div class="modal" id="contact"><div class="modalbox"><button class="close" onclick="closeModal('contact')">Close</button><h2>Contact FindBetter</h2><p>For support, privacy requests or questions, contact us on Telegram.</p><p style="margin-top:12px"><a href="https://t.me/FINDBETer" target="_blank" style="color:#7ea2ff;font-weight:800">@FINDBETer</a></p></div></div>
+
+<script>
+function openModal(id){document.getElementById(id).classList.add('show')}
+function closeModal(id){document.getElementById(id).classList.remove('show')}
+document.querySelectorAll('.modal').forEach(m=>m.addEventListener('click',e=>{if(e.target===m)m.classList.remove('show')}))
+document.getElementById('leadForm').addEventListener('submit',function(e){
+ e.preventDefault();
+ const age=Number(document.getElementById('age').value);
+ if(age<18){alert('FindBetter is available only to people aged 18 or older.');return}
+ const d=new FormData(this);
+ const msg=`FindBetter enquiry\n\nName: ${d.get('name')}\nAge: ${d.get('age')}\nCity: ${d.get('city')}\nConnection type: ${d.get('looking')}\nPreferred age: ${d.get('preferred_age')}\nAbout: ${d.get('about')||'Not provided'}`;
+ const url='https://t.me/share/url?url='+encodeURIComponent('https://t.me/FINDBETer')+'&text='+encodeURIComponent(msg);
+ window.open(url,'_blank','noopener,noreferrer');
+});
+</script>
+</body>
+</html>
